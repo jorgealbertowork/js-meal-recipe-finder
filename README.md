@@ -1,4 +1,4 @@
-## JS - Meal Recipe Finder App
+## JS Meal Recipe Finder App
 
 Search for specific or random meal recipes from the [themealdb.com](www.themealdb.com) API.
 
